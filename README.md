@@ -3,7 +3,7 @@
   Items marked TODO need your confirmation before publishing (see bottom of file).
 -->
 
-<img src="assets/banner.svg" alt="Santhosh Sivaprakasam. AI research, computer vision, machine learning." width="100%">
+<img src="banner.svg" alt="Santhosh Sivaprakasam. AI research, computer vision, machine learning." width="100%">
 
 <p>
   <a href="#current-focus"><code>01 focus</code></a> &nbsp;
@@ -18,7 +18,7 @@ Second-year computer science student at Chennai Institute of Technology. I like 
 
 <br>
 
-<img src="assets/kicker-01.svg" alt="01 Now" width="100%">
+<img src="kicker-01.svg" alt="01 Now" width="100%">
 
 ## Current focus
 
@@ -33,7 +33,7 @@ Four directions. Not all of them are active projects; the first two are research
 
 <br>
 
-<img src="assets/kicker-02.svg" alt="02 Work" width="100%">
+<img src="kicker-02.svg" alt="02 Work" width="100%">
 
 ## Selected work
 
@@ -41,7 +41,7 @@ Four directions. Not all of them are active projects; the first two are research
 
 `AI RESEARCH` · `COMPUTER VISION`
 
-<img src="assets/viz-quantization.svg" alt="Schematic grid of four small vision-language models against FP16, INT8 and INT4 precision, with stacked outlines for random seeds. No results shown." width="100%">
+<img src="viz-quantization.svg" alt="Schematic grid of four small vision-language models against FP16, INT8 and INT4 precision, with stacked outlines for random seeds. No results shown." width="100%">
 
 **Question.** Do lightweight VLMs lose accuracy at lower precision in the same way, or does it depend on the architecture?
 
@@ -72,7 +72,7 @@ Four directions. Not all of them are active projects; the first two are research
 
 `TIME SERIES` · `MACHINE LEARNING`
 
-<img src="assets/viz-forecast.svg" alt="Schematic with synthetic curves: observed series, SARIMA baseline, SARIMA with neural residual correction, and residual bars. Illustrative, not data." width="100%">
+<img src="viz-forecast.svg" alt="Schematic with synthetic curves: observed series, SARIMA baseline, SARIMA with neural residual correction, and residual bars. Illustrative, not data." width="100%">
 
 **Question.** For Chennai reservoir storage, can a neural network improve on a SARIMA model by learning from its residuals?
 
@@ -100,7 +100,7 @@ Four directions. Not all of them are active projects; the first two are research
 
 `AI ENGINEERING`
 
-<img src="assets/viz-career.svg" alt="Schematic of a prerequisite graph with topic nodes and one highlighted path from start to goal. Illustrative." width="100%">
+<img src="viz-career.svg" alt="Schematic of a prerequisite graph with topic nodes and one highlighted path from start to goal. Illustrative." width="100%">
 
 **Problem.** Learning plans are usually flat lists. Topics depend on each other, so the order matters.
 
@@ -119,7 +119,7 @@ Python · NetworkX · FastAPI · SQLAlchemy · Dijkstra's algorithm · D3.js · 
 
 <br>
 
-<img src="assets/kicker-03.svg" alt="03 Research" width="100%">
+<img src="kicker-03.svg" alt="03 Research" width="100%">
 
 ## Research
 
@@ -134,7 +134,7 @@ Neither entry is listed as published. Links will go here once there is something
 
 <br>
 
-<img src="assets/kicker-04.svg" alt="04 Toolkit" width="100%">
+<img src="kicker-04.svg" alt="04 Toolkit" width="100%">
 
 ## Toolkit
 
@@ -151,7 +151,7 @@ Things I have used in the projects above, not a list of things I claim to master
 
 <br>
 
-<img src="assets/kicker-05.svg" alt="05 Outside" width="100%">
+<img src="kicker-05.svg" alt="05 Outside" width="100%">
 
 ## Outside the editor
 
@@ -160,7 +160,7 @@ Things I have used in the projects above, not a list of things I claim to master
 
 <br>
 
-<img src="assets/kicker-06.svg" alt="06 Contact" width="100%">
+<img src="kicker-06.svg" alt="06 Contact" width="100%">
 
 ## Contact
 
